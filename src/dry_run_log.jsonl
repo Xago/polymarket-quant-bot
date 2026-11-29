@@ -6455,3 +6455,8 @@
 {"ts": 1795917496.4806738, "tick": 0, "market": "cfb-kan-okst-2026-11-28", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1795917496.4806738, "tick": 0, "market": "predictfun-fdv-above-1b-one-day-after-launch", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1795917496.4806738, "tick": 0, "market": "nba-ind-chi-2026-11-28", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1795947074.8683307, "tick": 0, "market": "cs2-fut-ast10-2026-11-29", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1795947074.8683307, "tick": 0, "market": "cs2-imp11-pv-2026-11-29", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1795947074.8683307, "tick": 0, "market": "predictfun-fdv-above-1b-one-day-after-launch", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1795947074.8683307, "tick": 0, "market": "will-pp-win-the-most-seats-in-the-2026-spanish-general-election", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1795947074.8683307, "tick": 0, "market": "nfl-lv-cle-2026-11-29-spread-home-4pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
