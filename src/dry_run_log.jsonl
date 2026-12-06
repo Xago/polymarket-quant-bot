@@ -6535,3 +6535,8 @@
 {"ts": 1796554704.8431587, "tick": 0, "market": "cs2-mouz-ts7-2026-12-06", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1796554704.8431587, "tick": 0, "market": "will-bitcoin-dip-to-35000-by-december-31-2026-744-877-748-219-467-465-646-211-122-947-537-552-555-361-972-954-635-887-657-996-643", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1796554704.8431587, "tick": 0, "market": "nfl-jax-chi-2026-12-06-spread-home-2pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1796584344.373942, "tick": 0, "market": "nfl-jax-chi-2026-12-06", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1796584344.373942, "tick": 0, "market": "nfl-lac-tb-2026-12-06-spread-home-5pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1796584344.373942, "tick": 0, "market": "nfl-det-atl-2026-12-06", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1796584344.373942, "tick": 0, "market": "nfl-gb-no-2026-12-06", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1796584344.373942, "tick": 0, "market": "nfl-det-atl-2026-12-06-spread-away-6pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
