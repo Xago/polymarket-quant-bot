@@ -6540,3 +6540,8 @@
 {"ts": 1796584344.373942, "tick": 0, "market": "nfl-det-atl-2026-12-06", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1796584344.373942, "tick": 0, "market": "nfl-gb-no-2026-12-06", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1796584344.373942, "tick": 0, "market": "nfl-det-atl-2026-12-06-spread-away-6pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1796606235.8772619, "tick": 0, "market": "nba-lac-min-2026-12-06", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1796606235.8772619, "tick": 0, "market": "nba-lal-okc-2026-12-06", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1796606235.8772619, "tick": 0, "market": "nba-was-nyk-2026-12-06", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1796606235.8772619, "tick": 0, "market": "nba-lac-min-2026-12-06-spread-home-5pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1796606235.8772619, "tick": 0, "market": "nfl-hou-pit-2026-12-07-total-36pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
