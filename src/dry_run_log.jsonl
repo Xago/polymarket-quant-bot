@@ -6599,3 +6599,8 @@
 {"ts": 1797125365.299298, "tick": 0, "market": "nba-orl-phi-2026-12-12", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1797125365.299298, "tick": 0, "market": "nba-gsw-cle-2026-12-12", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1797125365.299298, "tick": 0, "market": "cs2-g2-one6-2026-12-13", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1797173889.0142846, "tick": 0, "market": "epl-ars-bou-2026-12-13-ars", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1797173889.0142846, "tick": 0, "market": "iran-full-airspace-closure-by-december-15-2026", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1797173889.0142846, "tick": 0, "market": "epl-ars-bou-2026-12-13-bou", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1797173889.0142846, "tick": 0, "market": "sea-int-tor-2026-12-13-int", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1797173889.0142846, "tick": 0, "market": "bun-mai-fre-2026-12-13-total-2pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
