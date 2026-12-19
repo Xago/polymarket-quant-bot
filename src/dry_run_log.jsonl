@@ -6679,3 +6679,8 @@
 {"ts": 1797633002.8094487, "tick": 0, "market": "cfb-cin-ala-2026-12-18-spread-home-13pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1797633002.8094487, "tick": 0, "market": "cs2-hotu-bbl1-2026-12-18", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1797633002.8094487, "tick": 0, "market": "nba-uta-bos-2026-12-18", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1797644222.1547184, "tick": 0, "market": "nba-lal-min-2026-12-18", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1797644222.1547184, "tick": 0, "market": "nba-gsw-tor-2026-12-18", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1797644222.1547184, "tick": 0, "market": "nba-hou-mem-2026-12-18-spread-away-5pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1797644222.1547184, "tick": 0, "market": "nba-lac-mia-2026-12-18", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1797644222.1547184, "tick": 0, "market": "cfb-ind-byu-2026-12-18", "action": "SKIP", "reason": ["racha_perdidas"]}
