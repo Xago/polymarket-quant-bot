@@ -6824,3 +6824,8 @@
 {"ts": 1798191256.0307648, "tick": 0, "market": "nba-phi-lal-2026-12-25", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798191256.0307648, "tick": 0, "market": "will-bitcoin-reach-52pt5k-in-december-2026", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798191256.0307648, "tick": 0, "market": "will-bitcoin-reach-55000-by-december-31-2026-from-december-9", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798217348.9434493, "tick": 0, "market": "nba-sas-nyk-2026-12-25", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798217348.9434493, "tick": 0, "market": "nfl-gb-chi-2026-12-25", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798217348.9434493, "tick": 0, "market": "nba-sas-nyk-2026-12-25-total-212pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798217348.9434493, "tick": 0, "market": "nfl-gb-chi-2026-12-25-spread-home-3pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798217348.9434493, "tick": 0, "market": "nba-phi-lal-2026-12-25", "action": "SKIP", "reason": ["racha_perdidas"]}
