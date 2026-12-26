@@ -6844,3 +6844,8 @@
 {"ts": 1798271573.4160643, "tick": 0, "market": "epl-hul-liv-2026-12-26-liv", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798271573.4160643, "tick": 0, "market": "epl-hul-liv-2026-12-26-hul", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798271573.4160643, "tick": 0, "market": "itf-seidel1-milova2-2026-12-26", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798296637.5408838, "tick": 0, "market": "epl-tot-bou-2026-12-26-total-2pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798296637.5408838, "tick": 0, "market": "us-strike-on-cuba-by-december-31", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798296637.5408838, "tick": 0, "market": "epl-hul-liv-2026-12-26-liv", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798296637.5408838, "tick": 0, "market": "epl-eve-sun-2026-12-26-eve", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798296637.5408838, "tick": 0, "market": "epl-tot-bou-2026-12-26-total-3pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
