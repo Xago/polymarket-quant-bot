@@ -6874,3 +6874,8 @@
 {"ts": 1798386231.2027915, "tick": 0, "market": "epl-mun-not-2026-12-27-mun", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798386231.2027915, "tick": 0, "market": "nfl-tb-atl-2026-12-27", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798386231.2027915, "tick": 0, "market": "nfl-sf-kc-2026-12-27-total-46pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798402272.8167572, "tick": 0, "market": "epl-cry-ars-2026-12-27-ars", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798402272.8167572, "tick": 0, "market": "nfl-ari-no-2026-12-27-spread-home-7pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798402272.8167572, "tick": 0, "market": "nfl-car-pit-2026-12-27-spread-away-3pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798402272.8167572, "tick": 0, "market": "epl-cry-ars-2026-12-27-total-2pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798402272.8167572, "tick": 0, "market": "nba-okc-hou-2026-12-27-spread-home-17pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
