@@ -6889,3 +6889,8 @@
 {"ts": 1798437661.3630779, "tick": 0, "market": "will-jon-ossoff-win-the-2028-democratic-presidential-nomination-885", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798437661.3630779, "tick": 0, "market": "dota2-pandil-trolld-2026-12-27-game1", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798437661.3630779, "tick": 0, "market": "dota2-pandil-trolld-2026-12-27", "action": "SKIP", "reason": "error API: HTTP Error 404: Not Found"}
+{"ts": 1798474798.7205932, "tick": 0, "market": "israel-military-action-against-lebanon-on-december-29", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798474798.7205932, "tick": 0, "market": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798474798.7205932, "tick": 0, "market": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798474798.7205932, "tick": 0, "market": "will-marco-rubio-win-the-2028-republican-presidential-nomination", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798474798.7205932, "tick": 0, "market": "will-jon-ossoff-win-the-2028-us-presidential-election", "action": "SKIP", "reason": ["racha_perdidas"]}
