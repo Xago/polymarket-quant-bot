@@ -6933,3 +6933,8 @@
 {"ts": 1798671410.224626, "tick": 0, "market": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798671410.224626, "tick": 0, "market": "nba-phi-phx-2026-12-30", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798671410.224626, "tick": 0, "market": "nba-hou-gsw-2026-12-30", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798688263.0581408, "tick": 0, "market": "cfb-mia-utah-2026-12-30", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798688263.0581408, "tick": 0, "market": "nba-phi-phx-2026-12-30", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798688263.0581408, "tick": 0, "market": "nba-hou-gsw-2026-12-30", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798688263.0581408, "tick": 0, "market": "nba-nyk-uta-2026-12-30", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798688263.0581408, "tick": 0, "market": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506", "action": "SKIP", "reason": ["racha_perdidas"]}
