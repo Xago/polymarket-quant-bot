@@ -6947,3 +6947,8 @@
 {"ts": 1798743899.6503482, "tick": 0, "market": "cfb-fl-nebr-2026-12-31", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798743899.6503482, "tick": 0, "market": "nba-sas-cha-2026-12-31-spread-away-9pt5", "action": "SKIP", "reason": ["racha_perdidas"]}
 {"ts": 1798743899.6503482, "tick": 0, "market": "us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798762938.3146334, "tick": 0, "market": "will-4-jensen-huang-affairs-be-reported-by-december-31", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798762938.3146334, "tick": 0, "market": "nba-bkn-sac-2026-12-31", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798762938.3146334, "tick": 0, "market": "nba-nyk-phx-2026-12-31", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798762938.3146334, "tick": 0, "market": "israel-x-iran-ceasefire-continues-through-january-2-2027", "action": "SKIP", "reason": ["racha_perdidas"]}
+{"ts": 1798762938.3146334, "tick": 0, "market": "israel-x-iran-ceasefire-continues-through-january-1-2027", "action": "SKIP", "reason": ["racha_perdidas"]}
